@@ -1,10 +1,10 @@
 module github.com/aaronriekenberg/go-tetris
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/gdamore/tcell/v3 v3.6.0
-	github.com/mattn/go-runewidth v0.0.32
+	github.com/mattn/go-runewidth v0.0.33
 )
 
 require (
