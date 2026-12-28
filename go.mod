@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/gdamore/tcell/v3 v3.6.0
-	github.com/mattn/go-runewidth v0.0.33
+	github.com/mattn/go-runewidth v0.0.34
 )
 
 require (
